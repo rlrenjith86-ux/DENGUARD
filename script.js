@@ -50,10 +50,13 @@ document.addEventListener("DOMContentLoaded", () => {
             const formData = new FormData();
             formData.append("image", selectedFile);
 
-            const response = await fetch("/predict", {
-                method: "POST",
-                body: formData
-            });
+            const response = await fetch(
+    "https://denguard-backend.onrender.com/predict",
+    {
+        method: "POST",
+        body: formData
+    }
+);
 
             const data = await response.json();
 
