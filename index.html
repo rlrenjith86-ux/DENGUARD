@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORAL GUARD | AI Oral Health Screening</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        <span class="logo-icon">O</span>
+        <div>
+            <h2>ORAL GUARD</h2>
+            <small>AI-POWERED ORAL HEALTH SCREENING</small>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#screening">Screening</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tag">AI-POWERED RESEARCH PROJECT</span>
+
+        <h1>
+            Intelligent Oral Health
+            <span>Screening System</span>
+        </h1>
+
+        <p>
+            ORAL GUARD integrates artificial intelligence
+            and camera-based image capture to support
+            preliminary research classification of oral images.
+        </p>
+
+        <a href="#screening" class="primary-btn">
+            Start Screening →
+        </a>
+    </div>
+
+    <div class="hero-card">
+        <div class="medical-icon">✚</div>
+        <h3>ORAL GUARD</h3>
+        <p>AI-Based Oral Health Research</p>
+        <div class="status">
+            <span></span> AI MODEL INTEGRATED
+        </div>
+    </div>
+</section>
+
+
+<section class="screening-section" id="screening">
+    <div class="section-heading">
+        <span>SCREENING MODULE</span>
+        <h2>Start a New Screening</h2>
+        <p>Upload an oral cavity image for preliminary AI research classification.</p>
+    </div>
+
+    <div class="screening-card">
+        <div class="camera-icon">📷</div>
+        <h3>ORAL IMAGE CAPTURE</h3>
+
+        <p id="cameraStatus">
+            Select an oral cavity image to begin.
+        </p>
+
+        <input
+            type="file"
+            id="imageInput"
+            accept="image/jpeg,image/png,image/webp"
+            style="position:absolute; width:1px; height:1px; opacity:0.01; overflow:hidden;"
+        >
+
+        <label for="imageInput"
+               class="primary-btn"
+               id="startScan"
+               style="display:inline-block; cursor:pointer;">
+            Upload Oral Image
+        </label>
+
+        <div id="imagePreview" style="margin-top:20px;"></div>
+
+        <button
+            class="primary-btn"
+            id="analyzeButton"
+            type="button"
+            style="display:none; margin-top:15px;"
+        >
+            Analyze Image
+        </button>
+
+        <div id="result" style="margin-top:25px;"></div>
+
+        <p class="disclaimer">
+            Research prototype only. Results are not a medical diagnosis.
+        </p>
+    </div>
+</section>
+
+<section class="about-section" id="about">
+    <span>ABOUT THE PROJECT</span>
+    <h2>Technology for Oral Health Research</h2>
+
+    <p>
+        ORAL GUARD is an experimental research prototype
+        integrating ESP32-CAM image capture, a Flask backend
+        and a TensorFlow-based image classification model.
+    </p>
+
+    <p class="disclaimer">
+        Important: This prototype provides preliminary
+        research classifications only. It is not a medical
+        diagnostic device and cannot confirm or exclude
+        oral cancer. Consult a qualified dental professional
+        for clinical assessment.
+    </p>
+</section>
+</main>
+
+<footer>
+    <h3>ORAL GUARD</h3>
+    <p>AI-Based Oral Health Research Screening System</p>
+    <small>Research Prototype | © 2026</small>
+</footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
