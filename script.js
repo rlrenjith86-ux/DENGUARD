@@ -58,7 +58,20 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 );
 
-            const data = await response.json();
+            const responseText = await response.text();
+
+let data;
+
+try {
+    data = JSON.parse(responseText);
+} catch (error) {
+    throw new Error(
+        "Server returned HTML or invalid JSON. HTTP Status: " +
+        response.status +
+        ". Response: " +
+        responseText.substring(0, 300)
+    );
+}
 
             if (!response.ok || data.status !== "success") {
                 throw new Error(data.message || "Prediction failed.");
